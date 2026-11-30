@@ -1,0 +1,34 @@
+** TEST                            STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+****************************************************************************************
+** test.test_host_access            PASS      308970.00         102.01       3028.90  **
+** test.test_uart_tx                PASS      288430.00          10.61      27195.59  **
+** test.test_uart_tx_115200         PASS      663430.00          20.94      31680.53  **
+** test.test_uart_rx                PASS      500290.00          15.80      31659.61  **
+** test.test_uart_rx_115200         PASS     1133890.00          34.96      32438.04  **
+** test.test_spi_master_mode0       PASS      676150.00          22.84      29606.88  **
+** test.test_spi_master_mode1       PASS      676150.00          22.71      29773.49  **
+** test.test_spi_master_mode2       PASS      676150.00          22.74      29733.33  **
+** test.test_spi_master_mode3       PASS      676150.00          22.76      29705.12  **
+** test.test_i2c_100khz             PASS     1718770.00          54.63      31461.92  **
+** test.test_i2c_400khz             PASS     1322650.00          43.82      30184.07  **
+** test.test_crc                    PASS    10279500.00         330.51      31101.95  **
+** test.test_usb_tx                 PASS     2157750.00          64.64      33378.66  **
+** test.test_usb_rx                 PASS     1719170.00          56.78      30279.55  **
+** test.test_manchester_10mbit      PASS     1643850.00          49.19      33416.67  **
+** test.test_manchester_1mbit       PASS     1783170.00          70.38      25337.43  **
+** test.test_crossbar_outputs       PASS      355290.00          10.42      34103.28  **
+** test.test_crossbar_inputs        PASS     1543370.00          54.11      28522.55  **
+** test.test_host_errors            PASS     1267130.00          40.24      31486.41  **
+** test.test_uart_bridge            PASS      742230.00          25.75      28826.46  **
+** test.test_irq_handshake          PASS      221530.00           8.81      25133.48  **
+** test.test_isa                    PASS     1997250.00          81.49      24509.11  **
+** test.test_spi_port_edge_cases    PASS      222890.00           8.50      26207.68  **
+** test.test_reset_mid_run          PASS      262130.00           9.12      28737.76  **
+** test.test_fifo_own               PASS     3620090.00         126.24      28675.99  **
+** test.test_lane_loopback_codes    PASS    16833570.00         545.94      30834.20  **
+** test.test_rx_resync              PASS   112544570.00        3436.50      32749.77  **
+** test.test_ethernet_frame_1mbit   PASS     2320770.00          91.54      25351.76  **
+** test.test_lct_ring               PASS     1536450.00          43.74      35130.46  **
+****************************************************************************************
+** TESTS=29 PASS=29 FAIL=0 SKIP=0          169691740.03        5427.74      31263.79  **
+****************************************************************************************

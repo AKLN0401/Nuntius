@@ -1,0 +1,46 @@
+[gold]
+read_verilog -sv SRAM_BB
+read_verilog ART_BB
+read_verilog -sv -defer SRC_FILES
+hierarchy -check -top tt_um_akln0401_nuntius
+proc
+flatten
+opt_expr
+opt_clean
+opt -nodffe -nosdff
+fsm
+opt -nodffe -nosdff
+memory
+opt_clean
+prep -top tt_um_akln0401_nuntius
+async2sync
+splitnets
+rename -enumerate -pattern u_engine0.u_imem.wen% w:*u_engine0.*pe_imem.sv:14*_Y
+delete t:nuntius_art t:nuntius_cat
+delete =nuntius_art =nuntius_cat
+
+[gate]
+read_verilog SRAM_BB
+read_verilog ART_BB
+read_verilog -defer CELLS_V
+read_verilog -defer NETLIST
+prep -flatten -top tt_um_akln0401_nuntius
+hierarchy -top tt_um_akln0401_nuntius
+async2sync
+splitnets
+cd tt_um_akln0401_nuntius
+rename _00007_ u_engine0.u_imem.wen0
+cd ..
+rename -hide w:*.A w:*.A_N w:*.A0 w:*.A1 w:*.A2 w:*.A3 w:*.B w:*.B_N w:*.B1 w:*.B2 w:*.C w:*.C1 w:*.CLK w:*.D w:*.GATE w:*.GATE_N w:*.L_HI w:*.L_LO w:*.Q w:*.Q_N w:*.RESET_B w:*.S w:*.S0 w:*.S1 w:*.SCD w:*.SCE w:*.SET_B w:*.TE_B w:*.X w:*.Y w:*.Z  w:*._*_ w:*.IQ w:*.IQN w:net* w:clknet* w:rebuffer* w:hold* w:input* w:output* w:fanout* w:place* w:wire* w:split* w:clone* w:max_* w:load_slew* w:_*
+delete t:nuntius_art t:nuntius_cat
+delete =nuntius_art =nuntius_cat
+
+[strategy sat]
+use sat
+depth 12
+
+
+[partition tt_um_akln0401_nuntius]
+amend *.u_imem.en
+amend *.u_imem.wen0
+

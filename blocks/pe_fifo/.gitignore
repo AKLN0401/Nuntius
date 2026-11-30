@@ -1,0 +1,7 @@
+mutants/
+tb/sim.log
+tb/sim.vvp
+tb/*.vcd
+tb/vectors_*.txt
+tb/meta_*.txt
+tb/__pycache__/

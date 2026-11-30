@@ -1,0 +1,41 @@
+[tasks]
+prove_d2 prove depth2
+prove_d4 prove depth4
+cov_d2_g0 bmc depth2 goal0
+cov_d2_g1 bmc depth2 goal1
+cov_d2_g2 bmc depth2 goal2
+cov_d2_g3 bmc depth2 goal3
+cov_d2_g4 bmc depth2 goal4
+cov_d2_g5 bmc depth2 goal5
+cov_d4_g0 bmc depth4 goal0
+cov_d4_g1 bmc depth4 goal1
+cov_d4_g2 bmc depth4 goal2
+cov_d4_g3 bmc depth4 goal3
+cov_d4_g4 bmc depth4 goal4
+cov_d4_g5 bmc depth4 goal5
+
+[options]
+prove: mode prove
+bmc: mode bmc
+bmc: depth 20
+bmc: aigsmt none
+
+[engines]
+prove: abc pdr
+bmc: abc bmc3
+
+[script]
+read -formal -sv pe_fifo.sv fifo_formal.sv
+depth2: chparam -set Depth 2 fifo_formal
+depth4: chparam -set Depth 4 fifo_formal
+goal0: chparam -set CoverAsAssert 0 fifo_formal
+goal1: chparam -set CoverAsAssert 1 fifo_formal
+goal2: chparam -set CoverAsAssert 2 fifo_formal
+goal3: chparam -set CoverAsAssert 3 fifo_formal
+goal4: chparam -set CoverAsAssert 4 fifo_formal
+goal5: chparam -set CoverAsAssert 5 fifo_formal
+prep -top fifo_formal
+
+[files]
+../rtl/pe_fifo.sv
+fifo_formal.sv

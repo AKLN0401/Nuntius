@@ -1,0 +1,35 @@
+read_verilog -sv SRAM_STUB
+read_verilog ART_BB
+read_verilog -sv -defer SRC_FILES
+hierarchy -check -top tt_um_akln0401_nuntius
+proc
+flatten
+delete t:nuntius_art t:nuntius_cat
+delete =nuntius_art =nuntius_cat
+expose -input w:u_engine0.u_imem.u_sram.A_DOUT w:u_engine1.u_imem.u_sram.A_DOUT
+splitnets
+expose EXPOSE_W
+opt_clean
+rename tt_um_akln0401_nuntius gold
+design -stash A
+read_verilog -sv SRAM_STUB
+read_verilog ART_BB
+read_verilog -defer CELLS_V
+read_verilog -defer NETLIST
+hierarchy -top tt_um_akln0401_nuntius
+proc
+flatten
+delete t:nuntius_art t:nuntius_cat
+delete =nuntius_art =nuntius_cat
+expose -input w:u_engine0.u_imem.u_sram.A_DOUT w:u_engine1.u_imem.u_sram.A_DOUT
+splitnets
+expose EXPOSE_W
+opt_clean
+rename tt_um_akln0401_nuntius gate
+design -stash B
+design -copy-from A -as gold gold
+design -copy-from B -as gate gate
+read_verilog -sv CHK_V
+hierarchy -top chk
+flatten
+write_rtlil chk.il

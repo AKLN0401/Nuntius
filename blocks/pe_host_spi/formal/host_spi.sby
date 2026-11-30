@@ -1,0 +1,36 @@
+[tasks]
+prove
+bmc
+cov_we
+cov_re_dummy
+cov_re_pre
+cov_pop
+cov_err
+
+[options]
+aigsmt none
+prove: mode prove
+bmc: mode bmc
+bmc: depth 60
+cov_we: mode prove
+cov_re_dummy: mode prove
+cov_re_pre: mode prove
+cov_pop: mode prove
+cov_err: mode prove
+
+[engines]
+bmc: abc bmc3
+~bmc: abc pdr
+
+[script]
+cov_we: read -define COV_WE
+cov_re_dummy: read -define COV_RE_DUMMY
+cov_re_pre: read -define COV_RE_PRE
+cov_pop: read -define COV_POP
+cov_err: read -define COV_ERR
+read -formal -sv pe_host_spi.sv host_spi_formal.sv
+prep -top host_spi_formal
+
+[files]
+../rtl/pe_host_spi.sv
+host_spi_formal.sv

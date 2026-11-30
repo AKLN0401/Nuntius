@@ -1,0 +1,13 @@
+# sigrok-cli -I vcd:downsample=1000 -i trial_qi_GL.vcd -P qi -A qi=bytes-data:packets-data:packets-checksum-ok:packets-checksum-err:bytes-errors
+qi-1: 86
+qi-1: bb
+qi-1: 93
+qi-1: d3
+qi-1: d3
+qi-1: 5e
+qi-1: df
+qi-1: 68
+qi-1: 89
+qi-1: ce
+qi-1: Unknown
+qi-1: Checksum OK

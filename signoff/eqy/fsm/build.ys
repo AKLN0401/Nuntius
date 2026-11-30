@@ -1,0 +1,26 @@
+read_slang --top tt_um_akln0401_nuntius SRC_FILES SRAM_STUB
+proc
+flatten
+opt_clean
+expose EXPOSE_W
+rename tt_um_akln0401_nuntius gold
+design -stash A
+read_verilog -sv SRAM_STUB
+read_verilog -sv SRC_FILES
+hierarchy -check -top tt_um_akln0401_nuntius
+proc
+flatten
+opt_expr
+opt_clean
+opt -nodffe -nosdff
+fsm
+opt -nodffe -nosdff
+expose EXPOSE_W
+rename tt_um_akln0401_nuntius gate
+design -stash B
+design -copy-from A -as gold gold
+design -copy-from B -as gate gate
+read_verilog -sv CHK_V
+hierarchy -top chk
+flatten
+write_rtlil chk.il

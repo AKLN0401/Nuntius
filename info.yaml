@@ -1,0 +1,71 @@
+# Tiny Tapeout project information
+project:
+  title:        "Nuntius: Programmable Protocol Emulator"      # Project title
+  author:       "Khoi Nguyen"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "Jane Street protocol-emulator competition entry: two cycle-exact engines with table-driven line-coding lanes"      # One line description of what your project does
+  language:     "SystemVerilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     60000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 202x155 uM.
+  tiles: "8x4"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2, 8x2, 3x4, 4x4, 5x4, 6x4 or 8x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_akln0401_nuntius"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "tt_um_akln0401_nuntius.sv"
+    - "pe_sync2.sv"
+    - "pe_host_spi.sv"
+    - "pe_imem.sv"
+    - "pe_engine.sv"
+    - "pe_engine_exec.sv"
+    - "pe_lane.sv"
+    - "pe_lane_cfg.sv"
+    - "pe_lane_lct.sv"
+    - "pe_lane_timer.sv"
+    - "pe_fifo.sv"
+    - "pe_crossbar.sv"
+    - "pe_chipregs.sv"
+    - "RM_IHPSG13_1P_256x32_c2_bm_bist.v"
+    - "nuntius_art.v"
+    - "nuntius_cat.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "host SCK"
+  ui[1]: "host CS_n"
+  ui[2]: "host MOSI"
+  ui[3]: "protocol in 0"
+  ui[4]: "protocol in 1"
+  ui[5]: "protocol in 2"
+  ui[6]: "protocol in 3"
+  ui[7]: "protocol in 4"
+
+  # Outputs
+  uo[0]: "protocol out 0"
+  uo[1]: "protocol out 1"
+  uo[2]: "protocol out 2"
+  uo[3]: "protocol out 3"
+  uo[4]: "protocol out 4"
+  uo[5]: "protocol out 5"
+  uo[6]: "protocol out 6"
+  uo[7]: "host MISO"
+
+  # Bidirectional pins
+  uio[0]: "protocol io 7 (in 5)"
+  uio[1]: "protocol io 8 (in 6)"
+  uio[2]: "protocol io 9 (in 7)"
+  uio[3]: "protocol io 10 (in 8)"
+  uio[4]: "protocol io 11 (in 9)"
+  uio[5]: "protocol io 12 (in 10)"
+  uio[6]: "protocol io 13 (in 11)"
+  uio[7]: "protocol io 14 (in 12)"
+
+# Do not change!
+yaml_version: 6

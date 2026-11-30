@@ -1,0 +1,14 @@
+Verilator 5.052 --coverage, cocotb test/test.py (29 tests), FIFO_DEPTH=4 LCT_STATES=8, run 2026-11-29
+Command: cd test && make SIM=verilator EXTRA_ARGS="--coverage --timing -Wno-fatal -Wno-lint -Wno-style" (with -g2012 removed from COMPILE_ARGS), then verilator_coverage --annotate annotated coverage.dat
+
+** TESTS=29 PASS=29 FAIL=0 SKIP=0          169691740.03         561.48     302224.82  **
+
+Coverage Summary:
+  line      : 96.1% (  247/  257)
+  toggle    : 77.4% (11808/15256)
+  branch    : 93.6% (  309/  330)
+  expr      : 93.0% ( 1135/ 1221)
+  fsm_state : 0.0% (    0/    0)
+  fsm_arc   : 0.0% (    0/    0)
+Annotation Summary:
+  lines with all attached points covered : 69.00%  (977/1406)

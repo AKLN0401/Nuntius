@@ -1,0 +1,33 @@
+# sigrok-cli -I vcd -i trial_cec_RTL.cec.vcd -P cec:cec=cec -A cec=ack:nack:eom-0:eom-1:bytes:frames:sections:warnings
+cec-1: 0x40
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0x89
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0x8b
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0xbb
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0xab
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0x0f
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0x3c
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0xb1
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0xad
+cec-1: EOM=N
+cec-1: ACK
+cec-1: 0x63
+cec-1: EOM=Y
+cec-1: ACK
+cec-1: 40:89:8b:bb:ab:0f:3c:b1:ad:63
+cec-1: HDR: Playback_1, TV | OPC: VENDOR_COMMAND | OPS: 0x8b, 0xbb, 0xab, 0x0f, 0x3c, 0xb1, 0xad, 0x63 | R: ACK

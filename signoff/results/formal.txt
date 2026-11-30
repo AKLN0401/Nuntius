@@ -1,0 +1,40 @@
+SymbiYosys reruns, 2026-11-29 (blocks/pe_{fifo,host_spi,lane}/formal/run.sh). Proofs: abc pdr, unbounded; bmc8: bounded. Covers are assert(!goal) refutations: FAIL at frame n means the goal was reached at step n.
+
+task                     kind   result   detail
+fifo_cov_d2_g4           cover  FAIL     goal reached at frame 3, 0 s
+fifo_cov_d2_g1           cover  FAIL     goal reached at frame 6, 0 s
+fifo_cov_d2_g3           cover  FAIL     goal reached at frame 2, 0 s
+fifo_cov_d2_g0           cover  FAIL     goal reached at frame 4, 0 s
+fifo_cov_d2_g2           cover  FAIL     goal reached at frame 4, 0 s
+fifo_cov_d2_g5           cover  FAIL     goal reached at frame 4, 0 s
+fifo_cov_d4_g3           cover  FAIL     goal reached at frame 2, 0 s
+fifo_cov_d4_g4           cover  FAIL     goal reached at frame 3, 0 s
+fifo_cov_d4_g5           cover  FAIL     goal reached at frame 4, 0 s
+fifo_cov_d4_g0           cover  FAIL     goal reached at frame 6, 1 s
+fifo_cov_d4_g2           cover  FAIL     goal reached at frame 6, 1 s
+fifo_cov_d4_g1           cover  FAIL     goal reached at frame 10, 2 s
+fifo_prove_d2            proof  PASS     14 s
+fifo_prove_d4            proof  PASS     183 s
+host_spi_prove           proof  PASS     335 s
+host_spi_cov_err         cover  FAIL     goal reached at frame 62, 0 s
+host_spi_cov_re_dummy    cover  FAIL     goal reached at frame 256, 2 s
+host_spi_cov_pop         cover  FAIL     goal reached at frame 319, 3 s
+host_spi_cov_we          cover  FAIL     goal reached at frame 254, 7 s
+host_spi_cov_re_pre      cover  FAIL     goal reached at frame 319, 54 s
+lct_prove8               proof  PASS     14 s
+lct_prove16              proof  PASS     20 s
+lct_lcov1                cover  FAIL     goal reached at frame 3, 8 s
+lct_lcov2                cover  FAIL     goal reached at frame 3, 8 s
+lct_lcov3                cover  FAIL     goal reached at frame 2, 8 s
+lct_lcov4                cover  FAIL     goal reached at frame 3, 7 s
+lane_prove8              proof  PASS     16 s
+lane_prove16             proof  PASS     37 s
+lane_bmc8                proof  PASS     31 s
+lane_cov1                cover  FAIL     goal reached at frame 3, 9 s
+lane_cov2                cover  FAIL     goal reached at frame 3, 9 s
+lane_cov3                cover  FAIL     goal reached at frame 3, 9 s
+lane_cov4                cover  FAIL     goal reached at frame 3, 8 s
+lane_cov5                cover  FAIL     goal reached at frame 3, 9 s
+lane_cov6                cover  FAIL     goal reached at frame 3, 8 s
+lane_cov7                cover  FAIL     goal reached at frame 3, 8 s
+lane_cov8                cover  FAIL     goal reached at frame 3, 9 s

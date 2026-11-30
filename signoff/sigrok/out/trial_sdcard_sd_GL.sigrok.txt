@@ -1,0 +1,1409 @@
+# sigrok-cli -I vcd:downsample=20 -i /Users/khoinguyen/UMSILICON/JANESTREET-floorplan/test_trial_sdcard_sd_gl/../signoff/sigrok/out/trial_sdcard_sd_GL.pins.vcd -P sdcard_sd:cmd=cmd:clk=clk
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: GO_IDLE_STATE (0)
+sdcard_sd-1: Argument: 0x00000000
+sdcard_sd-1: CRC: 0x4a
+sdcard_sd-1: End bit
+sdcard_sd-1: Stuff bits
+sdcard_sd-1: CMD0 (GO_IDLE_STATE): Reset all SD cards
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: SEND_IF_COND (8)
+sdcard_sd-1: Argument: 0x000001aa
+sdcard_sd-1: CRC: 0x43
+sdcard_sd-1: End bit
+sdcard_sd-1: Reserved
+sdcard_sd-1: Supply voltage
+sdcard_sd-1: Check pattern
+sdcard_sd-1: CMD8 (SEND_IF_COND): Send interface condition to card
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: SEND_IF_COND (8)
+sdcard_sd-1: Argument: 0x000001aa
+sdcard_sd-1: CRC: 0x9
+sdcard_sd-1: End bit
+sdcard_sd-1: Reply: R7
+sdcard_sd-1: Reserved
+sdcard_sd-1: Voltage accepted: 2.7-3.6V
+sdcard_sd-1: Echo-back of check pattern
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: APP_CMD (55)
+sdcard_sd-1: Argument: 0x00000000
+sdcard_sd-1: CRC: 0x32
+sdcard_sd-1: End bit
+sdcard_sd-1: RCA
+sdcard_sd-1: Stuff bits
+sdcard_sd-1: CMD55 (APP_CMD): Next command is an application-specific command
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: Non-existant (55)
+sdcard_sd-1: Argument: 0x00000120
+sdcard_sd-1: CRC: 0x41
+sdcard_sd-1: End bit
+sdcard_sd-1: Reply: R1
+sdcard_sd-1: Card status
+sdcard_sd-1: OUT_OF_RANGE
+sdcard_sd-1: ADDRESS_ERROR
+sdcard_sd-1: BLOCK_LEN_ERROR
+sdcard_sd-1: ERASE_SEQ_ERROR
+sdcard_sd-1: ERASE_PARAM
+sdcard_sd-1: WP_VIOLATION
+sdcard_sd-1: CARD_IS_LOCKED
+sdcard_sd-1: LOCK_UNLOCK_FAILED
+sdcard_sd-1: COM_CRC_ERROR
+sdcard_sd-1: ILLEGAL_COMMAND
+sdcard_sd-1: CARD_ECC_FAILED
+sdcard_sd-1: CC_ERROR
+sdcard_sd-1: ERROR
+sdcard_sd-1: Reserved
+sdcard_sd-1: Reserved for DEFERRED_RESPONSE
+sdcard_sd-1: CSD_OVERWRITE
+sdcard_sd-1: WP_ERASE_SKIP
+sdcard_sd-1: CARD_ECC_DISABLED
+sdcard_sd-1: ERASE_RESET
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: READY_FOR_DATA
+sdcard_sd-1: Unknown
+sdcard_sd-1: Unknown
+sdcard_sd-1: APP_CMD
+sdcard_sd-1: Reserved for SDIO card
+sdcard_sd-1: AKE_SEQ_ERROR
+sdcard_sd-1: Reserved for application specific commands
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: SD_SEND_OP_COND (41)
+sdcard_sd-1: Argument: 0x40ff8000
+sdcard_sd-1: CRC: 0xb
+sdcard_sd-1: End bit
+sdcard_sd-1: VDD voltage window
+sdcard_sd-1: S18R
+sdcard_sd-1: Reserved
+sdcard_sd-1: XPC
+sdcard_sd-1: Reserved for eSD
+sdcard_sd-1: Host capacity support info
+sdcard_sd-1: Reserved
+sdcard_sd-1: ACMD41 (SD_SEND_OP_COND): Send HCS info and activate the card init process
+sdcard_sd-1: Reply: R3
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Reserved
+sdcard_sd-1: Argument
+sdcard_sd-1: Reserved
+sdcard_sd-1: End bit
+sdcard_sd-1: OCR register
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: APP_CMD (55)
+sdcard_sd-1: Argument: 0x00000000
+sdcard_sd-1: CRC: 0x32
+sdcard_sd-1: End bit
+sdcard_sd-1: RCA
+sdcard_sd-1: Stuff bits
+sdcard_sd-1: CMD55 (APP_CMD): Next command is an application-specific command
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: Non-existant (55)
+sdcard_sd-1: Argument: 0x00000120
+sdcard_sd-1: CRC: 0x41
+sdcard_sd-1: End bit
+sdcard_sd-1: Reply: R1
+sdcard_sd-1: Card status
+sdcard_sd-1: OUT_OF_RANGE
+sdcard_sd-1: ADDRESS_ERROR
+sdcard_sd-1: BLOCK_LEN_ERROR
+sdcard_sd-1: ERASE_SEQ_ERROR
+sdcard_sd-1: ERASE_PARAM
+sdcard_sd-1: WP_VIOLATION
+sdcard_sd-1: CARD_IS_LOCKED
+sdcard_sd-1: LOCK_UNLOCK_FAILED
+sdcard_sd-1: COM_CRC_ERROR
+sdcard_sd-1: ILLEGAL_COMMAND
+sdcard_sd-1: CARD_ECC_FAILED
+sdcard_sd-1: CC_ERROR
+sdcard_sd-1: ERROR
+sdcard_sd-1: Reserved
+sdcard_sd-1: Reserved for DEFERRED_RESPONSE
+sdcard_sd-1: CSD_OVERWRITE
+sdcard_sd-1: WP_ERASE_SKIP
+sdcard_sd-1: CARD_ECC_DISABLED
+sdcard_sd-1: ERASE_RESET
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: READY_FOR_DATA
+sdcard_sd-1: Unknown
+sdcard_sd-1: Unknown
+sdcard_sd-1: APP_CMD
+sdcard_sd-1: Reserved for SDIO card
+sdcard_sd-1: AKE_SEQ_ERROR
+sdcard_sd-1: Reserved for application specific commands
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: SD_SEND_OP_COND (41)
+sdcard_sd-1: Argument: 0x40ff8000
+sdcard_sd-1: CRC: 0xb
+sdcard_sd-1: End bit
+sdcard_sd-1: VDD voltage window
+sdcard_sd-1: S18R
+sdcard_sd-1: Reserved
+sdcard_sd-1: XPC
+sdcard_sd-1: Reserved for eSD
+sdcard_sd-1: Host capacity support info
+sdcard_sd-1: Reserved
+sdcard_sd-1: ACMD41 (SD_SEND_OP_COND): Send HCS info and activate the card init process
+sdcard_sd-1: Reply: R3
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Reserved
+sdcard_sd-1: Argument
+sdcard_sd-1: Reserved
+sdcard_sd-1: End bit
+sdcard_sd-1: OCR register
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: ALL_SEND_CID (2)
+sdcard_sd-1: Argument: 0x00000000
+sdcard_sd-1: CRC: 0x26
+sdcard_sd-1: End bit
+sdcard_sd-1: Stuff bits
+sdcard_sd-1: CMD2 (ALL_SEND_CID): Ask card for CID number
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Reserved
+sdcard_sd-1: Argument
+sdcard_sd-1: End bit
+sdcard_sd-1: CID/CSD register
+sdcard_sd-1: R2
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: SEND_RELATIVE_ADDR (3)
+sdcard_sd-1: Argument: 0x00000000
+sdcard_sd-1: CRC: 0x10
+sdcard_sd-1: End bit
+sdcard_sd-1: Stuff bits
+sdcard_sd-1: CMD3 (SEND_RELATIVE_ADDR): Ask card for new relative card address (RCA)
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: SEND_RELATIVE_ADDR (3)
+sdcard_sd-1: Argument: 0x59b40500
+sdcard_sd-1: CRC: 0x1
+sdcard_sd-1: End bit
+sdcard_sd-1: Card status bits
+sdcard_sd-1: Relative card address
+sdcard_sd-1: Reply: R6
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: SELECT/DESELECT_CARD (7)
+sdcard_sd-1: Argument: 0x59b40000
+sdcard_sd-1: CRC: 0x3d
+sdcard_sd-1: End bit
+sdcard_sd-1: CMD7 (SELECT/DESELECT_CARD): Select / deselect card
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: SELECT/DESELECT_CARD (7)
+sdcard_sd-1: Argument: 0x00000700
+sdcard_sd-1: CRC: 0x3a
+sdcard_sd-1: End bit
+sdcard_sd-1: Card status bits
+sdcard_sd-1: Relative card address
+sdcard_sd-1: Reply: R6
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: ERASE_WR_BLK_START (32)
+sdcard_sd-1: Argument: 0xe2403cde
+sdcard_sd-1: CRC: 0x40
+sdcard_sd-1: End bit
+sdcard_sd-1: CMD32 (ERASE_WR_BLK_START): CMD32
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: ERASE_WR_BLK_START (32)
+sdcard_sd-1: Argument: 0x00000900
+sdcard_sd-1: CRC: 0x76
+sdcard_sd-1: End bit
+sdcard_sd-1: Reply: R1
+sdcard_sd-1: Card status
+sdcard_sd-1: OUT_OF_RANGE
+sdcard_sd-1: ADDRESS_ERROR
+sdcard_sd-1: BLOCK_LEN_ERROR
+sdcard_sd-1: ERASE_SEQ_ERROR
+sdcard_sd-1: ERASE_PARAM
+sdcard_sd-1: WP_VIOLATION
+sdcard_sd-1: CARD_IS_LOCKED
+sdcard_sd-1: LOCK_UNLOCK_FAILED
+sdcard_sd-1: COM_CRC_ERROR
+sdcard_sd-1: ILLEGAL_COMMAND
+sdcard_sd-1: CARD_ECC_FAILED
+sdcard_sd-1: CC_ERROR
+sdcard_sd-1: ERROR
+sdcard_sd-1: Reserved
+sdcard_sd-1: Reserved for DEFERRED_RESPONSE
+sdcard_sd-1: CSD_OVERWRITE
+sdcard_sd-1: WP_ERASE_SKIP
+sdcard_sd-1: CARD_ECC_DISABLED
+sdcard_sd-1: ERASE_RESET
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: READY_FOR_DATA
+sdcard_sd-1: Unknown
+sdcard_sd-1: Unknown
+sdcard_sd-1: APP_CMD
+sdcard_sd-1: Reserved for SDIO card
+sdcard_sd-1: AKE_SEQ_ERROR
+sdcard_sd-1: Reserved for application specific commands
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: host
+sdcard_sd-1: Command: ERASE_WR_BLK_END (33)
+sdcard_sd-1: Argument: 0x33fe4128
+sdcard_sd-1: CRC: 0x5c
+sdcard_sd-1: End bit
+sdcard_sd-1: CMD33 (ERASE_WR_BLK_END): CMD33
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 0
+sdcard_sd-1: 1
+sdcard_sd-1: Start bit
+sdcard_sd-1: Transmission: card
+sdcard_sd-1: Command: ERASE_WR_BLK_END (33)
+sdcard_sd-1: Argument: 0x00000900
+sdcard_sd-1: CRC: 0x40
+sdcard_sd-1: End bit
+sdcard_sd-1: Reply: R1
+sdcard_sd-1: Card status
+sdcard_sd-1: OUT_OF_RANGE
+sdcard_sd-1: ADDRESS_ERROR
+sdcard_sd-1: BLOCK_LEN_ERROR
+sdcard_sd-1: ERASE_SEQ_ERROR
+sdcard_sd-1: ERASE_PARAM
+sdcard_sd-1: WP_VIOLATION
+sdcard_sd-1: CARD_IS_LOCKED
+sdcard_sd-1: LOCK_UNLOCK_FAILED
+sdcard_sd-1: COM_CRC_ERROR
+sdcard_sd-1: ILLEGAL_COMMAND
+sdcard_sd-1: CARD_ECC_FAILED
+sdcard_sd-1: CC_ERROR
+sdcard_sd-1: ERROR
+sdcard_sd-1: Reserved
+sdcard_sd-1: Reserved for DEFERRED_RESPONSE
+sdcard_sd-1: CSD_OVERWRITE
+sdcard_sd-1: WP_ERASE_SKIP
+sdcard_sd-1: CARD_ECC_DISABLED
+sdcard_sd-1: ERASE_RESET
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: CURRENT_STATE
+sdcard_sd-1: READY_FOR_DATA
+sdcard_sd-1: Unknown
+sdcard_sd-1: Unknown
+sdcard_sd-1: APP_CMD
+sdcard_sd-1: Reserved for SDIO card
+sdcard_sd-1: AKE_SEQ_ERROR
+sdcard_sd-1: Reserved for application specific commands
+sdcard_sd-1: Reserved for manufacturer test mode
+sdcard_sd-1: Reserved for manufacturer test mode

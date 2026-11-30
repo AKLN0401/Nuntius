@@ -1,0 +1,2 @@
+read_liberty -ignore_miss_func -ignore_miss_dir -setattr liberty_cell ~/.ciel/ciel/ihp-sg13/versions/89d42ee6d2fd9b50b86a1aada6fee6673c3e6008/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p20V_25C.lib
+write_verilog -noattr cells.v

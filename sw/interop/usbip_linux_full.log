@@ -1,0 +1,72 @@
+# Linux 7.3.0-9-generic, usbip-utils 2.0, vhci-hcd; chip firmware on the ISS via sw/interop/usbip_dev.py --speed full
+## dmesg (vhci named the first attempt, device 9, low speed; the kernel reset the port and enumerated it as device 10 at full speed)
+[ 1737.433636] vhci_hcd vhci_hcd.0: pdev(0) rhport(0) sockfd(3)
+[ 1737.433642] vhci_hcd vhci_hcd.0: devid(65537) speed(2) speed_str(full-speed)
+[ 1737.433657] vhci_hcd vhci_hcd.0: Device attached
+[ 1737.610662] vhci_hcd vhci_hcd.0: vhci_device speed not set
+[ 1737.665094] usb 3-1: new low-speed USB device number 9 using vhci_hcd
+[ 1737.803539] vhci_hcd vhci_hcd.0: vhci_device speed not set
+[ 1737.918185] vhci_hcd vhci_hcd.0: vhci_device speed not set
+[ 1737.970549] usb 3-1: new full-speed USB device number 10 using vhci_hcd
+[ 1738.099611] vhci_hcd vhci_hcd.0: vhci_device speed not set
+[ 1738.150197] usb 3-1: SetAddress Request (10) to port 0
+[ 1738.263266] usb 3-1: New USB device found, idVendor=6666, idProduct=0001, bcdDevice= 1.00
+[ 1738.351408] usb 3-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+## lsusb -v -d 6666:0001
+
+Bus 003 Device 010: ID 6666:0001 Prototype product Vendor ID 
+Negotiated speed: Full Speed (12Mbps)
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               2.00
+  bDeviceClass            0 [unknown]
+  bDeviceSubClass         0 [unknown]
+  bDeviceProtocol         0 
+  bMaxPacketSize0         8
+  idVendor           0x6666 Prototype product Vendor ID
+  idProduct          0x0001 
+  bcdDevice            1.00
+  iManufacturer           0 
+  iProduct                0 
+  iSerial                 0 
+  bNumConfigurations      1
+  Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength       0x0012
+    bNumInterfaces          1
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0x80
+      (Bus Powered)
+    MaxPower              100mA
+    Interface Descriptor:
+      bLength                 9
+      bDescriptorType         4
+      bInterfaceNumber        0
+      bAlternateSetting       0
+      bNumEndpoints           0
+      bInterfaceClass       255 Vendor Specific Class
+      bInterfaceSubClass      0 [unknown]
+      bInterfaceProtocol      0 
+      iInterface              0 
+## /sys/bus/usb/devices/3-1
+speed: 12
+devnum: 10
+bConfigurationValue: 1
+## bridge log (one line per URB)
+usbip: full-speed device listening on 127.0.0.1:3240
+usbip: imported
+urb   52  setup 8006000100004000  -> status   0  18 bytes 120100020000000866660100000100000001
+urb   53  setup 8006000100004000  -> status   0  18 bytes 120100020000000866660100000100000001
+urb   54  setup 8006000100001200  -> status   0  18 bytes 120100020000000866660100000100000001
+urb   55  setup 8006000600000a00  -> status -32   0 bytes 
+urb   56  setup 8006000600000a00  -> status -32   0 bytes 
+urb   57  setup 8006000600000a00  -> status -32   0 bytes 
+urb   58  setup 8006000200000900  -> status   0   9 bytes 090212000101008032
+urb   59  setup 8006000200001200  -> status   0  18 bytes 0902120001010080320904000000ff000000
+urb   60  setup 0009010000000000  -> status   0   0 bytes 
+urb   61  setup 8006000600000a00  -> status -32   0 bytes 
+urb   62  setup 8006000a00000400  -> status -32   0 bytes 
+urb   63  setup 8000000000000200  -> status -32   0 bytes 

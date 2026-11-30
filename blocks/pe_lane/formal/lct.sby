@@ -1,0 +1,37 @@
+[tasks]
+prove8 prove s8
+prove16 prove s16
+lcov1 cover s8
+lcov2 cover s8
+lcov3 cover s8
+lcov4 cover s8
+
+[options]
+prove: mode prove
+prove: depth 40
+prove: aigsmt none
+prove: multiclock off
+cover: multiclock off
+cover: mode bmc
+cover: depth 20
+cover: aigsmt none
+cover: multiclock off
+
+[engines]
+prove: abc pdr
+cover: abc bmc3
+
+[script]
+read -formal -sv pe_lane_lct.sv f_lct.sv
+s8: chparam -set LctStates 8 f_lct
+s16: chparam -set LctStates 16 f_lct
+lcov1: chparam -set CoverSel 1 f_lct
+lcov2: chparam -set CoverSel 2 f_lct
+lcov3: chparam -set CoverSel 3 f_lct
+lcov4: chparam -set CoverSel 4 f_lct
+prep -top f_lct
+async2sync
+
+[files]
+../rtl/pe_lane_lct.sv
+f_lct.sv

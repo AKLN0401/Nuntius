@@ -1,0 +1,8 @@
+{
+  "//": "Local trial run of the chip top, standing in for the TT-generated src/user_config.json (no TT pin template, so pin placement differs from the GitHub Actions sign-off run).",
+  "//": "From the repository root, in the LibreLane Nix shell (PYTHONPATH=. loads the SRAM PDN plugin):",
+  "//": "PYTHONPATH=. librelane --pdk ihp-sg13cmos5l src/config.json src/local_config.json",
+  "DESIGN_NAME": "tt_um_akln0401_nuntius",
+  "VERILOG_FILES": ["dir::*.sv", "dir::RM_IHPSG13_1P_256x32_c2_bm_bist.v"],
+  "DIE_AREA": [0, 0, 1724.16, 710.64]
+}

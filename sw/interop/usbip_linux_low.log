@@ -1,0 +1,68 @@
+# Linux 7.3.0-9-generic, usbip-utils 2.0, vhci-hcd; chip firmware on the ISS via sw/interop/usbip_dev.py --speed low
+## dmesg
+[  548.340767] vhci_hcd vhci_hcd.0: pdev(0) rhport(0) sockfd(3)
+[  548.340772] vhci_hcd vhci_hcd.0: devid(65537) speed(1) speed_str(low-speed)
+[  548.340782] vhci_hcd vhci_hcd.0: Device attached
+[  548.562270] usb 3-1: new low-speed USB device number 7 using vhci_hcd
+[  548.997724] usb 3-1: SetAddress Request (7) to port 0
+[  549.347746] usb 3-1: New USB device found, idVendor=1209, idProduct=0001, bcdDevice= 1.00
+[  549.931040] usb 3-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[  556.350621] audit: type=1400 audit(1795966244.544:376): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/platform/vhci_hcd.0/uevent" pid=7759 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=501 ouid=0
+[  556.351399] audit: type=1400 audit(1795966244.545:378): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/platform/vhci_hcd.0/uevent" pid=7759 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=501 ouid=0
+[  671.532473] audit: type=1400 audit(1795966359.727:380): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/platform/vhci_hcd.0/uevent" pid=7791 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+[  671.533254] audit: type=1400 audit(1795966359.728:382): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/platform/vhci_hcd.0/uevent" pid=7791 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+## lsusb -v -d 1209:0001
+
+Bus 003 Device 007: ID 1209:0001 Generic pid.codes Test PID
+Negotiated speed: Low Speed (1Mbps)
+Device Descriptor:
+  bLength                18
+  bDescriptorType         1
+  bcdUSB               1.10
+  bDeviceClass            0 [unknown]
+  bDeviceSubClass         0 [unknown]
+  bDeviceProtocol         0 
+  bMaxPacketSize0         8
+  idVendor           0x1209 Generic
+  idProduct          0x0001 pid.codes Test PID
+  bcdDevice            1.00
+  iManufacturer           0 
+  iProduct                0 
+  iSerial                 0 
+  bNumConfigurations      1
+  Configuration Descriptor:
+    bLength                 9
+    bDescriptorType         2
+    wTotalLength       0x0012
+    bNumInterfaces          1
+    bConfigurationValue     1
+    iConfiguration          0 
+    bmAttributes         0x80
+      (Bus Powered)
+    MaxPower              100mA
+    Interface Descriptor:
+      bLength                 9
+      bDescriptorType         4
+      bInterfaceNumber        0
+      bAlternateSetting       0
+      bNumEndpoints           0
+      bInterfaceClass       255 Vendor Specific Class
+      bInterfaceSubClass      0 [unknown]
+      bInterfaceProtocol      0 
+      iInterface              0 
+## /sys/bus/usb/devices/3-1
+speed: 1.5
+devnum: 7
+bConfigurationValue: 1
+## bridge log (one line per URB)
+usbip: low-speed device listening on 127.0.0.1:3240
+usbip: imported
+urb   38  setup 8006000100004000  -> status   0  18 bytes 120110010000000809120100000100000001
+urb   39  setup 8006000100001200  -> status   0  18 bytes 120110010000000809120100000100000001
+urb   40  setup 8006000200000900  -> status   0   9 bytes 090212000101008032
+urb   41  setup 8006000200001200  -> status   0  18 bytes 0902120001010080320904000000ff000000
+urb   42  setup 0009010000000000  -> status   0   0 bytes 
+urb   43  setup 8006000a00000400  -> status -32   0 bytes 
+urb   44  setup 8000000000000200  -> status -32   0 bytes 
+urb   45  setup 8006000a00000400  -> status -32   0 bytes 
+urb   46  setup 8000000000000200  -> status -32   0 bytes 

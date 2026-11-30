@@ -1,0 +1,52 @@
+[tasks]
+prove8 prove s8
+prove16 prove s16
+bmc8 bmc s8
+cov1 cover
+cov2 cover
+cov3 cover
+cov4 cover
+cov5 cover
+cov6 cover
+cov7 cover
+cov8 cover
+
+[options]
+prove: mode prove
+prove: depth 40
+prove: aigsmt none
+prove: multiclock off
+bmc: mode bmc
+bmc: depth 30
+bmc: aigsmt none
+bmc: multiclock off
+cover: mode bmc
+cover: depth 30
+cover: aigsmt none
+cover: multiclock off
+
+[engines]
+prove: abc pdr
+bmc: abc bmc3
+cover: abc bmc3
+
+[script]
+s8: read_slang --top f_lane -G LctStates=8 -G CoverSel=0 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+s16: read_slang --top f_lane -G LctStates=16 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov1: read_slang --top f_lane -G LctStates=8 -G CoverSel=1 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov2: read_slang --top f_lane -G LctStates=8 -G CoverSel=2 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov3: read_slang --top f_lane -G LctStates=8 -G CoverSel=3 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov4: read_slang --top f_lane -G LctStates=8 -G CoverSel=4 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov5: read_slang --top f_lane -G LctStates=8 -G CoverSel=5 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov6: read_slang --top f_lane -G LctStates=8 -G CoverSel=6 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov7: read_slang --top f_lane -G LctStates=8 -G CoverSel=7 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+cov8: read_slang --top f_lane -G LctStates=8 -G CoverSel=8 pe_lane.sv pe_lane_lct.sv pe_lane_cfg.sv pe_lane_timer.sv f_lane.sv
+prep -top f_lane
+async2sync
+
+[files]
+../rtl/pe_lane.sv
+../rtl/pe_lane_lct.sv
+../rtl/pe_lane_cfg.sv
+../rtl/pe_lane_timer.sv
+f_lane.sv

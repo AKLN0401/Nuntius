@@ -1,0 +1,15 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+MACRO nuntius_art
+  CLASS BLOCK ;
+  ORIGIN 0 0 ;
+  FOREIGN nuntius_art 0 0 ;
+  SIZE 845.600 BY 26.400 ;
+  SYMMETRY X Y ;
+  OBS
+    LAYER Metal3 ;
+      RECT 0.000 0.000 845.600 26.400 ;
+  END
+END nuntius_art
+END LIBRARY

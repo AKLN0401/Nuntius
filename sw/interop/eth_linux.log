@@ -1,0 +1,30 @@
+# Linux 7.3.0-9-generic, TAP nuntius0 10.0.0.7/24; chip ARP responder on the ISS via sw/interop/eth_tap.py
+## sudo arping -b -c 3 -I nuntius0 10.0.0.42
+ARPING 10.0.0.42 from 10.0.0.7 nuntius0
+Unicast reply from 10.0.0.42 [02:00:00:00:00:AA]  189.280ms
+Unicast reply from 10.0.0.42 [02:00:00:00:00:AA]  167.087ms
+Unicast reply from 10.0.0.42 [02:00:00:00:00:AA]  279.573ms
+Sent 3 probes (3 broadcast(s))
+Received 3 response(s)
+## ip neigh flush; ping -c 1 10.0.0.42 (the kernel resolves the address itself; the chip has no ICMP)
+PING 10.0.0.42 (10.0.0.42) 56(84) bytes of data.
+
+--- 10.0.0.42 ping statistics ---
+1 packets transmitted, 0 received, 100% packet loss, time 0ms
+
+## ip neigh show dev nuntius0
+10.0.0.42 lladdr 02:00:00:00:00:aa REACHABLE 
+## bridge log (one line per frame Linux sent)
+eth_tap: chip on nuntius0 (10.0.0.42, 02:00:00:00:00:aa)
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:16 type 0800  54 bytes -> no reply
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:fb type 0800  94 bytes -> no reply
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:fb type 0800  94 bytes -> no reply
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:16 type 0800  54 bytes -> no reply
+in  56:5c:8c:44:cd:66 > ff:ff:ff:ff:ff:ff type 0806  42 bytes -> reply 565c8c44cd660200000000aa080600010800060400020200000000aa0a00002a565c8c44cd660a000007
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:fb type 0800  94 bytes -> no reply
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:fb type 0800 123 bytes -> no reply
+in  56:5c:8c:44:cd:66 > ff:ff:ff:ff:ff:ff type 0806  42 bytes -> reply 565c8c44cd660200000000aa080600010800060400020200000000aa0a00002a565c8c44cd660a000007
+in  56:5c:8c:44:cd:66 > 01:00:5e:00:00:fb type 0800 123 bytes -> no reply
+in  56:5c:8c:44:cd:66 > ff:ff:ff:ff:ff:ff type 0806  42 bytes -> reply 565c8c44cd660200000000aa080600010800060400020200000000aa0a00002a565c8c44cd660a000007
+in  56:5c:8c:44:cd:66 > ff:ff:ff:ff:ff:ff type 0806  42 bytes -> reply 565c8c44cd660200000000aa080600010800060400020200000000aa0a00002a565c8c44cd660a000007
+in  56:5c:8c:44:cd:66 > 02:00:00:00:00:aa type 0800  98 bytes -> no reply

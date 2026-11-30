@@ -1,0 +1,17 @@
+name: hardware freeze
+on: [push, workflow_dispatch]
+jobs:
+  freeze:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      # Fails if the RTL, flow configuration, or pinout differ from the tagged tape-out design.
+      - name: Compare hardware with tag hw-freeze
+        shell: bash
+        run: |
+          git rev-parse --verify hw-freeze^{commit}
+          git diff --stat --exit-code hw-freeze HEAD -- src info.yaml
