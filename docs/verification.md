@@ -9,14 +9,14 @@ Solo entry; until a field-programmable gate array (FPGA) board is available, all
 | Specification and instruction-set simulator (ISS) | What should the chip do, cycle by cycle? | `spec.md` (R1–R28), audited before any RTL; cycle-exact ISS written from it |
 | Block benches | Does each block match its model every cycle? | 8 blocks and the top level: `MISMATCHES 0`, no coverage gaps |
 | Top-level lockstep bench | Does the whole chip match the ISS on random programs? | 4 configurations, `MISMATCHES 0`, no coverage gaps |
-| Mutation testing | Would the benches notice a bug? | 741 of 741 behaviour-changing mutants killed |
-| Formal proofs | Does a property hold for every input sequence, not only the tested ones? | Host SPI port, FIFO, and lane: all properties proved unbounded |
+| Mutation testing | Would the benches notice a bug? | 741 of 776 mutants killed; the 35 survivors reviewed as equivalent (2 confirmed by proof) |
+| Formal proofs | Does a property hold for every input sequence, not only the tested ones? | Host SPI port, FIFO, and lane proved unbounded, except `lane_bmc8` (bounded to 8 cycles); open items below |
 | Line-code table proofs | Does each line code decode what it encodes, at what clock error? | 7 tables: round trip, run length, clock tolerance, liveness proved |
 | Protocol scenarios | Does each protocol work on the chip against an independent decoder? | 50 protocol families; ISS 586 tests, RTL 291 tests; ISS and RTL observables identical |
 | Third-party decoding | Does a decoder nobody on the project wrote agree? | sigrok decodes 48 of 50 RTL cases; the 2 others are decoder limits |
 | Third-party software | Does unmodified host software drive the chip? | OpenOCD 0.12 scans a two-TAP chain through the chip on the ISS and RTL; Linux 7.3 enumerates and configures the low- and full-speed USB devices over USB/IP, and resolves the chip's address by ARP over a TAP interface (ISS) |
 | Margin measurements | Does the chip measure tolerances it can predict? | every measured boundary equals its derived rule model; RTL subset 7 of 7 equal to the ISS ([margin.md](margin.md)) |
-| Code coverage | Which RTL lines do the protocol scenarios not reach? | line 96.1 %, branch 93.6 %, toggle 77.4 % |
+| Code coverage | Which RTL lines does the `test/test.py` suite (29 tests) not reach? | line 96.1 %, branch 93.6 %, toggle 77.4 % |
 | Netlist equivalence | Is the synthesized netlist of the floorplan run 11 design the RTL? | 551 of 552 partitions proved, 0 disproved; the last is too large for induction, not a mismatch |
 | Gate-level simulation | Does the final layout's netlist run the protocol suite? | 29 of 29 with zero delay (CI, frozen layout); 29 of 29 with slow-corner SDF delays (run 11 netlist) |
 | Physical sign-off (local LibreLane 3.1, floorplan run 11) | Does the layout meet timing at 60 MHz and pass DRC and LVS? | slow-corner setup slack +1.096 ns; route DRC 0; LVS 0; antenna 0 |
