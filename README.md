@@ -43,6 +43,21 @@ The chip has not been manufactured yet, so every result here comes from simulati
 
 The hardware is frozen at tag `hw-freeze`. Logs for each row are in [signoff/results/](signoff/results/). Method, open items, and how I used AI: [docs/verification.md](docs/verification.md).
 
+## Power
+
+Estimated from gate-level simulation of the final netlist: OpenSTA reads every signal change from the simulation plus the extracted wire capacitance, at the typical corner (1.2 V, 25 °C, 60 MHz). Core only; pad power is not included.
+
+| Protocol | Line rate | Power | Above idle |
+|---|---|---|---|
+| Idle (clock running, engines stopped) | | 14.0 mW | |
+| UART transmit | 115,200 baud | 14.8 mW | +0.8 mW |
+| SPI master, mode 0 | | 14.5 mW | +0.5 mW |
+| I2C | 400 kHz | 14.5 mW | +0.5 mW |
+| Low-speed USB transmit | 1.5 Mbit/s | 14.1 mW | +0.1 mW |
+| Manchester (the 10BASE-T line code) | 10 Mbit/s | 14.0 mW | +0.0 mW |
+
+Most of the 14 mW is the clock: all 3,166 flip-flops are clocked every cycle (about 10 mW) and the clock tree takes 3.9 mW, so a protocol adds under 1 mW, mostly instruction-memory reads. Clock gating would be the way to cut it. Each measurement window also includes setup and readback, which understates the protocol's share, most for USB and Manchester. Details and commands: [signoff/power/results.md](signoff/power/results.md).
+
 ## Layout
 
 The two memory blocks (SRAMs) sit in the bottom corners. My cat is in the middle, drawn in the Metal2 layer.
@@ -50,6 +65,10 @@ The two memory blocks (SRAMs) sit in the bottom corners. My cat is in the middle
 ![Full die](docs/img/layout_die.png)
 
 <img src="docs/img/layout_cat.png" alt="Die art: the cat on Metal2 with the name on Metal3" width="400">
+
+Closer in. Left: placed flip-flops and gates with everything above Metal1 hidden; the bands between the rows are power rails. Right: one NAND2 gate, with two PMOS transistors in the n-well at the top and two NMOS below. The red strips are the polysilicon gates.
+
+<img src="docs/img/layout_cells.png" alt="Placed standard cells, layers above Metal1 hidden" width="520"> <img src="docs/img/layout_nand2.png" alt="One NAND2 gate" width="240">
 
 ## Where things are
 

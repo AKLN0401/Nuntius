@@ -33,3 +33,6 @@ sw/trial/draw_result.txt
 !sw/interop/eth_linux.log
 !sw/interop/usbip_linux_*.log
 !signoff/results/*.log
+!signoff/power/logs/power_*.log
+signoff/power/sim_build/
+signoff/power/logs/*.xml

@@ -1,0 +1,37 @@
+error:
+       … while calling the 'import' builtin
+         at «string»:1:2:
+            1| (import <nixpkgs> {}).bashInteractive
+             |  ^
+
+       … while realising the context of a path
+
+       … while calling the 'findFile' builtin
+         at «string»:1:9:
+            1| (import <nixpkgs> {}).bashInteractive
+             |         ^
+
+       error: file 'nixpkgs' was not found in the Nix search path (add it using $NIX_PATH or -I)
+uses bash from your environment
+OpenSTA 2.7.0 GITDIR-NOT Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: src/runs/margin5/final/nl/tt_um_akln0401_nuntius.nl.v line 162155, module nuntius_art not found. Creating black box for u_art.
+Warning: src/runs/margin5/final/nl/tt_um_akln0401_nuntius.nl.v line 162156, module nuntius_cat not found. Creating black box for u_cat.
+Annotated 86606 pin activities.
+vcd         86606
+unannotated     0
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.00e-02   1.24e-05   1.51e-06   1.00e-02  71.6%
+Combinational          5.81e-06   3.05e-05   3.01e-06   3.93e-05   0.3%
+Clock                  1.67e-03   2.23e-03   3.02e-05   3.93e-03  28.1%
+Macro                  1.06e-07   0.00e+00   1.98e-07   3.04e-07   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.17e-02   2.28e-03   3.49e-05   1.40e-02 100.0%
+                          83.5%      16.2%       0.2%
