@@ -69,29 +69,31 @@ Full details: [docs/info.md](docs/info.md). The complete rules the hardware must
 
 ## See it work
 
-These are the chip's pins in a simulation of the real hardware design (RTL), with labels from sigrok, an open-source decoder that shares no code with this project. Time is shown in chip clock cycles and in microseconds at 60 MHz.
+These are screenshots of the Surfer waveform viewer showing a simulation of the real hardware design (RTL). Each picture shows the chip's pins and, at the bottom, `pc_q`, the program counter of engine 0, so you can see the program stepping while the pins move. Each pad has its own row: `uo_*` are output pins, `uio_out_*` and `uio_oe_*` are the value and output-enable of a two-way pin, and `uio_in_*` and `ui_in_*` are what the chip reads.
 
-UART: the byte 0xA5 at 115,200 baud. The line idles high, drops for the start bit, then sends the 8 data bits, lowest bit first.
+The test bench runs its clock at 20 ns instead of the chip's 16.67 ns (60 MHz), so every time on these axes is 1.2 times longer than on the real chip; the number of clock cycles is the same.
 
-![UART waveform](docs/img/wave_uart.svg)
+UART: the byte 0xA5. The line (`uo_0`) idles high, drops for the start bit, then sends the 8 data bits lowest bit first (1,0,1,0,0,1,0,1), then the stop bit. `pc_q` steps between 04 and 05: the two-instruction loop that sends one bit.
 
-I2C: a write of 0x12 and 0x34 to the device at address 0x50 at 400 kHz. The data line (SDA) may change only while the clock (SCL) is low; each byte ends with an acknowledge (A) from the device.
+![UART in Surfer](docs/img/surfer_uart_tx_115200.png)
 
-![I2C waveform](docs/img/wave_i2c.svg)
+I2C at 400 kHz: the start of a write to the device at address 0x50. I2C wires are open-drain: the chip pulls a line low by turning its driver on (`uio_oe_*` = 1) and otherwise lets a resistor pull it high; `uio_in_*` is the level on the wire. Line 1 is the clock (SCL), line 0 is the data (SDA).
 
-SPI, mode 0: the chip sends 0xA5 on MOSI and receives 0x5A on MISO, one bit per clock pulse, while chip select (CS) is low.
+![I2C in Surfer](docs/img/surfer_i2c_400khz.png)
 
-![SPI waveform](docs/img/wave_spi.svg)
+SPI, mode 0: chip select (`uo_2`) goes low, the clock (`uo_1`) pulses 8 times, and the chip sends 0xA5 on MOSI (`uo_0`) while reading 0x5A on MISO (`ui_in_3`). Each bit is read on a rising clock edge.
 
-Low-speed USB: a full data packet on the two wires D+ and D−, from the SYNC pattern to the CRC checksum.
+![SPI in Surfer](docs/img/surfer_spi_master_mode0.png)
 
-![USB waveform](docs/img/wave_usb.svg)
+Low-speed USB: one data packet on the two wires D+ (`uio_out_0`) and D− (`uio_out_1`), which always carry opposite levels while the chip drives them (`uio_oe_0` = 1).
 
-10 Mbit/s Manchester, the Ethernet 10BASE-T line code: every bit has an edge in its middle, so the receiver can recover the clock from the data. sigrok has no Manchester decoder, so these bits are read from the waveform by the plotting script.
+![USB in Surfer](docs/img/surfer_usb_tx.png)
 
-![Manchester waveform](docs/img/wave_eth.svg)
+Manchester, the Ethernet 10BASE-T line code: every bit has an edge in its middle, so the receiver can recover the clock from the data. Here `pc_q` stays at 01 the whole time: the lane's encoding table sends every bit while the engine only waits (technique 2 above). It runs at 10 Mbit/s on the 60 MHz chip.
 
-`python3 signoff/sigrok/wave_svg.py` regenerates these from the cocotb tests in `test/test.py`. The test bench clock is 20 ns; the pictures rescale it to the chip's 60 MHz.
+![Manchester in Surfer](docs/img/surfer_manchester_10mbit.png)
+
+sigrok, an open-source decoder that shares no code with this project, decodes these simulations as 0xA5 (UART), a write of 0x12 and 0x34 to 0x50 with acknowledges (I2C), 0xA5 out and 0x5A in (SPI), and a DATA0 packet with a correct CRC16 (USB). `signoff/sigrok/surfer_shots.py` takes the screenshots.
 
 ## How I checked it
 

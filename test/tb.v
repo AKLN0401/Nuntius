@@ -37,6 +37,11 @@ module tb ();
   wire [7:0] uio_out;
   wire [7:0] uio_oe;
 
+  // One-bit views of the pads the protocol tests use, so a waveform viewer shows each pad as its own trace.
+  wire uo_0 = uo_out[0], uo_1 = uo_out[1], uo_2 = uo_out[2];
+  wire uio_out_0 = uio_out[0], uio_out_1 = uio_out[1], uio_oe_0 = uio_oe[0], uio_oe_1 = uio_oe[1];
+  wire uio_in_0 = uio_in[0], uio_in_1 = uio_in[1], ui_in_3 = ui_in[3];
+
   // Replace tt_um_akln0401_nuntius with your module name:
   tt_um_akln0401_nuntius `TB_PARAMS user_project (
       .ui_in  (ui_in),    // Dedicated inputs
