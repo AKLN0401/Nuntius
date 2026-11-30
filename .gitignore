@@ -36,3 +36,4 @@ sw/trial/draw_result.txt
 !signoff/power/logs/power_*.log
 signoff/power/sim_build/
 signoff/power/logs/*.xml
+signoff/sigrok/waves_work/

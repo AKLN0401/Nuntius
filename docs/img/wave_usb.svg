@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="290" viewBox="0 0 1100 290" data-t0-ps="1729282666" data-t1-ps="1796275000" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="26" font-size="15" font-weight="bold" fill="#1a1a1a">USB low-speed DATA0 packet (1.5 Mbit/s signalling, NRZI) sent by the chip: RTL simulation of Nuntius</text>
+<text x="16" y="80" fill="#0b6bcb" font-weight="bold">uio[0]  D+</text>
+<text x="16" y="97" fill="#555555">USB D+ (driven when oe=1)</text>
+<line x1="250" y1="92" x2="1070" y2="92" stroke="#d0d4da" stroke-dasharray="2 4"/>
+<polyline data-signal="uio[0]  D+" data-edges="54" fill="none" stroke="#0b6bcb" stroke-width="2" stroke-linejoin="miter" points="250.0,92 251.6,92 251.6,64 259.8,64 259.8,92 268.0,92 268.0,64 276.1,64 276.1,92 284.3,92 284.3,64 292.4,64 292.4,92 300.6,92 300.6,64 333.2,64 333.2,92 341.4,92 341.4,64 349.6,64 349.6,92 357.7,92 357.7,64 382.2,64 382.2,92 390.4,92 390.4,64 398.5,64 398.5,92 406.7,92 406.7,64 414.8,64 414.8,92 423.0,92 423.0,64 431.2,64 431.2,92 439.3,92 439.3,64 496.4,64 496.4,92 553.6,92 553.6,64 594.4,64 594.4,92 651.5,92 651.5,64 659.6,64 659.6,92 676.0,92 676.0,64 684.1,64 684.1,92 692.3,92 692.3,64 700.4,64 700.4,92 708.6,92 708.6,64 716.8,64 716.8,92 724.9,92 724.9,64 733.1,64 733.1,92 741.2,92 741.2,64 749.4,64 749.4,92 757.6,92 757.6,64 765.7,64 765.7,92 773.9,92 773.9,64 782.0,64 782.0,92 798.4,92 798.4,64 806.5,64 806.5,92 863.7,92 863.7,64 880.0,64 880.0,92 896.3,92 896.3,64 912.6,64 912.6,92 928.9,92 928.9,64 945.3,64 945.3,92 969.7,92 969.7,64 977.9,64 977.9,92 986.1,92 986.1,64 994.2,64 994.2,92 1010.5,92 1010.5,64 1026.9,64 1026.9,92 1043.2,92 1043.2,64 1068.1,64 1068.1,92 1070.0,92"/>
+<text x="16" y="134" fill="#c2410c" font-weight="bold">uio[1]  D-</text>
+<text x="16" y="151" fill="#555555">USB D- (J when released)</text>
+<line x1="250" y1="146" x2="1070" y2="146" stroke="#d0d4da" stroke-dasharray="2 4"/>
+<polyline data-signal="uio[1]  D-" data-edges="55" fill="none" stroke="#c2410c" stroke-width="2" stroke-linejoin="miter" points="250.0,118 251.6,118 251.6,146 259.8,146 259.8,118 268.0,118 268.0,146 276.1,146 276.1,118 284.3,118 284.3,146 292.4,146 292.4,118 300.6,118 300.6,146 333.2,146 333.2,118 341.4,118 341.4,146 349.6,146 349.6,118 357.7,118 357.7,146 382.2,146 382.2,118 390.4,118 390.4,146 398.5,146 398.5,118 406.7,118 406.7,146 414.8,146 414.8,118 423.0,118 423.0,146 431.2,146 431.2,118 439.3,118 439.3,146 496.4,146 496.4,118 553.6,118 553.6,146 594.4,146 594.4,118 651.5,118 651.5,146 659.6,146 659.6,118 676.0,118 676.0,146 684.1,146 684.1,118 692.3,118 692.3,146 700.4,146 700.4,118 708.6,118 708.6,146 716.8,146 716.8,118 724.9,118 724.9,146 733.1,146 733.1,118 741.2,118 741.2,146 749.4,146 749.4,118 757.6,118 757.6,146 765.7,146 765.7,118 773.9,118 773.9,146 782.0,146 782.0,118 798.4,118 798.4,146 806.5,146 806.5,118 863.7,118 863.7,146 880.0,146 880.0,118 896.3,118 896.3,146 912.6,146 912.6,118 928.9,118 928.9,146 945.3,146 945.3,118 969.7,118 969.7,146 977.9,146 977.9,118 986.1,118 986.1,146 994.2,146 994.2,118 1010.5,118 1010.5,146 1026.9,146 1026.9,118 1043.2,118 1043.2,146 1068.1,146 1068.1,118 1068.5,118 1068.5,146 1070.0,146"/>
+<text x="16" y="186" fill="#555555">sigrok usb</text>
+<rect x="251.6" y="168" width="65.4" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="SYNC" x="284.3" y="186" text-anchor="middle" fill="#1a1a1a">SYNC</text>
+<rect x="317.0" y="168" width="65.1" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="DATA0" x="349.5" y="186" text-anchor="middle" fill="#1a1a1a">DATA0</text>
+<rect x="382.1" y="168" width="65.2" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="00" x="414.7" y="186" text-anchor="middle" fill="#1a1a1a">00</text>
+<rect x="447.3" y="168" width="73.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="FF" x="484.1" y="186" text-anchor="middle" fill="#1a1a1a">FF</text>
+<rect x="520.8" y="168" width="73.6" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="FF" x="557.6" y="186" text-anchor="middle" fill="#1a1a1a">FF</text>
+<rect x="594.4" y="168" width="73.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="7E" x="631.1" y="186" text-anchor="middle" fill="#1a1a1a">7E</text>
+<rect x="667.8" y="168" width="65.2" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="01" x="700.5" y="186" text-anchor="middle" fill="#1a1a1a">01</text>
+<rect x="733.1" y="168" width="65.3" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="80" x="765.7" y="186" text-anchor="middle" fill="#1a1a1a">80</text>
+<rect x="798.3" y="168" width="65.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="FC" x="831.1" y="186" text-anchor="middle" fill="#1a1a1a">FC</text>
+<rect x="872.1" y="168" width="64.9" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="55" x="904.5" y="186" text-anchor="middle" fill="#1a1a1a">55</text>
+<rect x="937.0" y="168" width="130.6" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="CRC16 0xD50D" x="1002.3" y="186" text-anchor="middle" fill="#1a1a1a">CRC16 0xD50D</text>
+<line x1="250" y1="206" x2="1070" y2="206" stroke="#1a1a1a"/>
+<line x1="250.0" y1="206" x2="250.0" y2="211" stroke="#1a1a1a"/>
+<text x="250.0" y="226" text-anchor="middle" fill="#1a1a1a">0</text>
+<text x="250.0" y="242" text-anchor="middle" fill="#555555">0.00</text>
+<line x1="352.0" y1="206" x2="352.0" y2="211" stroke="#1a1a1a"/>
+<text x="352.0" y="226" text-anchor="middle" fill="#1a1a1a">500</text>
+<text x="352.0" y="242" text-anchor="middle" fill="#555555">8.33</text>
+<line x1="454.0" y1="206" x2="454.0" y2="211" stroke="#1a1a1a"/>
+<text x="454.0" y="226" text-anchor="middle" fill="#1a1a1a">1000</text>
+<text x="454.0" y="242" text-anchor="middle" fill="#555555">16.67</text>
+<line x1="556.0" y1="206" x2="556.0" y2="211" stroke="#1a1a1a"/>
+<text x="556.0" y="226" text-anchor="middle" fill="#1a1a1a">1500</text>
+<text x="556.0" y="242" text-anchor="middle" fill="#555555">25.00</text>
+<line x1="658.0" y1="206" x2="658.0" y2="211" stroke="#1a1a1a"/>
+<text x="658.0" y="226" text-anchor="middle" fill="#1a1a1a">2000</text>
+<text x="658.0" y="242" text-anchor="middle" fill="#555555">33.33</text>
+<line x1="760.0" y1="206" x2="760.0" y2="211" stroke="#1a1a1a"/>
+<text x="760.0" y="226" text-anchor="middle" fill="#1a1a1a">2500</text>
+<text x="760.0" y="242" text-anchor="middle" fill="#555555">41.67</text>
+<line x1="862.0" y1="206" x2="862.0" y2="211" stroke="#1a1a1a"/>
+<text x="862.0" y="226" text-anchor="middle" fill="#1a1a1a">3000</text>
+<text x="862.0" y="242" text-anchor="middle" fill="#555555">50.00</text>
+<line x1="964.0" y1="206" x2="964.0" y2="211" stroke="#1a1a1a"/>
+<text x="964.0" y="226" text-anchor="middle" fill="#1a1a1a">3500</text>
+<text x="964.0" y="242" text-anchor="middle" fill="#555555">58.33</text>
+<line x1="1066.0" y1="206" x2="1066.0" y2="211" stroke="#1a1a1a"/>
+<text x="1066.0" y="226" text-anchor="middle" fill="#1a1a1a">4000</text>
+<text x="1066.0" y="242" text-anchor="middle" fill="#555555">66.67</text>
+<text x="16" y="226" fill="#1a1a1a">clock cycles</text>
+<text x="16" y="242" fill="#555555">microseconds</text>
+<text x="16" y="265" fill="#555555">Time is scaled to the chip's 60 MHz clock (1 cycle = 16.667 ns; the simulation clock is 20 ns). Origin = window start.</text>
+<text x="16" y="282" fill="#555555">Test test_usb_tx; decoded with sigrok-cli (usb_signalling + usb_packet decoders).</text>
+<text x="1084" y="282" text-anchor="end" fill="#555555">© 2026 Khoi Nguyen</text>
+</svg>

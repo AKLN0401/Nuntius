@@ -67,6 +67,32 @@ Full details: [docs/info.md](docs/info.md). The complete rules the hardware must
 
 `make demo` runs nine protocols (UART, I2C, CAN, 1-Wire, JTAG, low- and full-speed USB, Ethernet ARP and Qi) on the chip model and checks each one. It takes about ten seconds and needs only Python 3.
 
+## See it work
+
+These are the chip's pins in a simulation of the real hardware design (RTL), with labels from sigrok, an open-source decoder that shares no code with this project. Time is shown in chip clock cycles and in microseconds at 60 MHz.
+
+UART: the byte 0xA5 at 115,200 baud. The line idles high, drops for the start bit, then sends the 8 data bits, lowest bit first.
+
+![UART waveform](docs/img/wave_uart.svg)
+
+I2C: a write of 0x12 and 0x34 to the device at address 0x50 at 400 kHz. The data line (SDA) may change only while the clock (SCL) is low; each byte ends with an acknowledge (A) from the device.
+
+![I2C waveform](docs/img/wave_i2c.svg)
+
+SPI, mode 0: the chip sends 0xA5 on MOSI and receives 0x5A on MISO, one bit per clock pulse, while chip select (CS) is low.
+
+![SPI waveform](docs/img/wave_spi.svg)
+
+Low-speed USB: a full data packet on the two wires D+ and D−, from the SYNC pattern to the CRC checksum.
+
+![USB waveform](docs/img/wave_usb.svg)
+
+10 Mbit/s Manchester, the Ethernet 10BASE-T line code: every bit has an edge in its middle, so the receiver can recover the clock from the data. sigrok has no Manchester decoder, so these bits are read from the waveform by the plotting script.
+
+![Manchester waveform](docs/img/wave_eth.svg)
+
+`python3 signoff/sigrok/wave_svg.py` regenerates these from the cocotb tests in `test/test.py`. The test bench clock is 20 ns; the pictures rescale it to the chip's 60 MHz.
+
 ## How I checked it
 
 The RTL is the hardware description, written in SystemVerilog. The ISS is the Python model of the chip, written from the specification, not from the RTL, so the two can catch each other's mistakes.
@@ -105,7 +131,7 @@ Most of the 14 mW is the clock: all 3,166 flip-flops are clocked every cycle (ab
 
 ## Layout
 
-The two memory blocks (SRAMs) sit in the bottom corners. My cat is in the middle, drawn in the Metal2 layer.
+The two memory blocks (SRAMs) sit in the bottom corners. Sprint, my host family's cat, is in the middle, drawn in the Metal2 layer.
 
 ![Full die](docs/img/layout_die.png)
 

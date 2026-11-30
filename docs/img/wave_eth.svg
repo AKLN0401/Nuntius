@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="272" viewBox="0 0 1100 272" data-t0-ps="1343416666" data-t1-ps="1347616666" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="26" font-size="15" font-weight="bold" fill="#1a1a1a">10 Mbit/s Manchester (10BASE-T line code): end of preamble, SFD, first payload bytes; RTL simulation of Nuntius</text>
+<text x="16" y="80" fill="#0b6bcb" font-weight="bold">uio[0]  TX</text>
+<text x="16" y="97" fill="#555555">Manchester line (pad)</text>
+<line x1="250" y1="92" x2="1070" y2="92" stroke="#d0d4da" stroke-dasharray="2 4"/>
+<polyline data-signal="uio[0]  TX" data-edges="49" fill="none" stroke="#0b6bcb" stroke-width="2" stroke-linejoin="miter" points="250.0,64 259.8,64 259.8,92 279.3,92 279.3,64 298.8,64 298.8,92 318.3,92 318.3,64 337.9,64 337.9,92 357.4,92 357.4,64 376.9,64 376.9,92 396.4,92 396.4,64 416.0,64 416.0,92 435.5,92 435.5,64 455.0,64 455.0,92 474.5,92 474.5,64 494.0,64 494.0,92 513.6,92 513.6,64 533.1,64 533.1,92 552.6,92 552.6,64 572.1,64 572.1,92 591.7,92 591.7,64 611.2,64 611.2,92 630.7,92 630.7,64 650.2,64 650.2,92 669.8,92 669.8,64 689.3,64 689.3,92 708.8,92 708.8,64 718.6,64 718.6,92 728.3,92 728.3,64 747.9,64 747.9,92 767.4,92 767.4,64 777.1,64 777.1,92 786.9,92 786.9,64 796.7,64 796.7,92 806.4,92 806.4,64 816.2,64 816.2,92 826.0,92 826.0,64 845.5,64 845.5,92 865.0,92 865.0,64 874.8,64 874.8,92 884.5,92 884.5,64 894.3,64 894.3,92 904.0,92 904.0,64 923.6,64 923.6,92 943.1,92 943.1,64 952.9,64 952.9,92 962.6,92 962.6,64 982.1,64 982.1,92 1001.7,92 1001.7,64 1021.2,64 1021.2,92 1040.7,92 1040.7,64 1060.2,64 1060.2,92 1070.0,92"/>
+<text x="16" y="132" fill="#555555">bits, LSB first</text>
+<rect x="269.5" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="279.3" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="289.0" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="298.8" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="308.6" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="318.3" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="328.1" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="337.9" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="347.6" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="357.4" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="367.1" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="376.9" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="386.7" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="396.4" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="406.2" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="416.0" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="425.7" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="435.5" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="445.2" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="455.0" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="464.8" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="474.5" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="484.3" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="494.0" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="503.8" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="513.6" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="523.3" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="533.1" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="542.9" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="552.6" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="562.4" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="572.1" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="581.9" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="591.7" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="601.4" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="611.2" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="621.0" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="630.7" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="640.5" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="650.2" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="660.0" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="669.8" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="679.5" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="689.3" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="699.0" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="708.8" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="718.6" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="728.3" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="738.1" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="0" x="747.9" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="757.6" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="767.4" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="777.1" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="786.9" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="796.7" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="806.4" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="816.2" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="826.0" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="835.7" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="845.5" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="855.2" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="865.0" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="874.8" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="884.5" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="894.3" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="904.0" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="913.8" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="0" x="923.6" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="933.3" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="1" x="943.1" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="952.9" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="962.6" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="972.4" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="0" x="982.1" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="991.9" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="1001.7" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<rect x="1011.4" y="114" width="19.5" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="0" x="1021.2" y="132" text-anchor="middle" fill="#1a1a1a">0</text>
+<rect x="1031.0" y="114" width="19.5" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="1" x="1040.7" y="132" text-anchor="middle" fill="#1a1a1a">1</text>
+<text x="16" y="168" fill="#555555">bytes</text>
+<rect x="269.5" y="150" width="156.2" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="55" x="347.6" y="168" text-anchor="middle" fill="#1a1a1a">55</text>
+<rect x="425.7" y="150" width="156.2" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="55" x="503.8" y="168" text-anchor="middle" fill="#1a1a1a">55</text>
+<rect x="581.9" y="150" width="156.2" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="D5 SFD" x="660.0" y="168" text-anchor="middle" fill="#1a1a1a">D5 SFD</text>
+<rect x="738.1" y="150" width="156.2" height="26" rx="3" fill="#eef1f5" stroke="#555555"/>
+<text data-ann="DE" x="816.2" y="168" text-anchor="middle" fill="#1a1a1a">DE</text>
+<rect x="894.3" y="150" width="156.2" height="26" rx="3" fill="#dfe6ee" stroke="#555555"/>
+<text data-ann="AD" x="972.4" y="168" text-anchor="middle" fill="#1a1a1a">AD</text>
+<line x1="250" y1="188" x2="1070" y2="188" stroke="#1a1a1a"/>
+<line x1="250.0" y1="188" x2="250.0" y2="193" stroke="#1a1a1a"/>
+<text x="250.0" y="208" text-anchor="middle" fill="#1a1a1a">0</text>
+<text x="250.0" y="224" text-anchor="middle" fill="#555555">0.00</text>
+<line x1="412.7" y1="188" x2="412.7" y2="193" stroke="#1a1a1a"/>
+<text x="412.7" y="208" text-anchor="middle" fill="#1a1a1a">50</text>
+<text x="412.7" y="224" text-anchor="middle" fill="#555555">0.83</text>
+<line x1="575.4" y1="188" x2="575.4" y2="193" stroke="#1a1a1a"/>
+<text x="575.4" y="208" text-anchor="middle" fill="#1a1a1a">100</text>
+<text x="575.4" y="224" text-anchor="middle" fill="#555555">1.67</text>
+<line x1="738.1" y1="188" x2="738.1" y2="193" stroke="#1a1a1a"/>
+<text x="738.1" y="208" text-anchor="middle" fill="#1a1a1a">150</text>
+<text x="738.1" y="224" text-anchor="middle" fill="#555555">2.50</text>
+<line x1="900.8" y1="188" x2="900.8" y2="193" stroke="#1a1a1a"/>
+<text x="900.8" y="208" text-anchor="middle" fill="#1a1a1a">200</text>
+<text x="900.8" y="224" text-anchor="middle" fill="#555555">3.33</text>
+<line x1="1063.5" y1="188" x2="1063.5" y2="193" stroke="#1a1a1a"/>
+<text x="1063.5" y="208" text-anchor="middle" fill="#1a1a1a">250</text>
+<text x="1063.5" y="224" text-anchor="middle" fill="#555555">4.17</text>
+<text x="16" y="208" fill="#1a1a1a">clock cycles</text>
+<text x="16" y="224" fill="#555555">microseconds</text>
+<text x="16" y="247" fill="#555555">Time is scaled to the chip's 60 MHz clock (1 cycle = 16.667 ns; the simulation clock is 20 ns). Origin = window start.</text>
+<text x="16" y="264" fill="#555555">Test test_manchester_10mbit; no sigrok decoder; bits read from the VCD by wave_svg.py.</text>
+<text x="1084" y="264" text-anchor="end" fill="#555555">© 2026 Khoi Nguyen</text>
+</svg>

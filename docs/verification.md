@@ -153,7 +153,7 @@ The Tiny Tapeout continuous-integration (CI) flow builds the layout from source 
 
 ## Floorplan and die art
 
-Both SRAM macros are placed with orientation FS, mirrored about the die's vertical axis at x = 14.60 um and x = 1295.96 um. The die art has two blocks, neither with pins or power. `nuntius_cat` is the designer's cat picture on Metal2 (dithered, 200 by 312 pixels at 1.35 um) with Metal1 and Activ filler to hold the global density minimums, and the name "KHOI NGUYEN" on Metal3 under it, in one block at the die centre. `nuntius_art` is the line "NUNTIUS  JS PROTOCOL EMULATOR CHALLENGE 2027" on Metal3 between the two SRAMs at the bottom edge. The generator is `art/make_art.py`; positions are in `src/config.json`.
+Both SRAM macros are placed with orientation FS, mirrored about the die's vertical axis at x = 14.60 um and x = 1295.96 um. The die art has two blocks, neither with pins or power. `nuntius_cat` is a picture of Sprint, my host family's cat, on Metal2 (dithered, 200 by 312 pixels at 1.35 um) with Metal1 and Activ filler to hold the global density minimums, and the name "KHOI NGUYEN" on Metal3 under it, in one block at the die centre. `nuntius_art` is the line "NUNTIUS  JS PROTOCOL EMULATOR CHALLENGE 2027" on Metal3 between the two SRAMs at the bottom edge. The generator is `art/make_art.py`; positions are in `src/config.json`.
 
 ## Findings the tests produced
 
