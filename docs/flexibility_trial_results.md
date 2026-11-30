@@ -15,6 +15,8 @@ sdcard_sd            payload e2403cde33fe4128
 
 All three passed by 15:39 UTC the same day. The hardware is unchanged: the RTL under `src/` is the frozen logic, and the gate-level runs use the netlist of floorplan run 11 (`src/runs/margin5/final/nl/tt_um_akln0401_nuntius.nl.v`), whose layout the `hw-freeze` tag now marks (its CI run is pending). The tag and commit named in the rules (`159b284`) are those at the time the rules were fixed.
 
+This public repository starts from a single clean commit, so its history does not show when the rules were written. The rules and the pool were first committed on 2026-11-25 at 00:32 UTC (commit `1b336c0`), about two and a half days before the draw round was published (2026-11-27 17:00 UTC). That commit, and `159b284`, are in my earlier development repository, which I can show on request.
+
 Four undrawn pool protocols (mdio, microwire, usb_power_delivery, ir_rc5) were implemented after the round was published at 2026-11-27 17:00 UTC; none of them was drawn, and the rules' exclusion of demonstrated protocols applied when the pool was fixed.
 
 ## Results

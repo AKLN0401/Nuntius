@@ -44,3 +44,7 @@ Each protocol is graded PASS (criteria 1 to 3 met), PARTIAL (stated subset met, 
 ## Window
 
 Implementation starts after the draw. Results, the firmware, the tests, and the decoder output are committed and pushed within 7 days of the draw round (by 2026-12-04 17:00 UTC). Work committed after the window is reported separately and does not change the grade.
+
+## Note added 2026-11-29
+
+The rules above are unchanged since they were fixed. The commit `159b284` they name, and the commit that added these rules (`1b336c0`, 2026-11-25 00:32 UTC), are in my earlier development repository; this public repository starts from a single clean commit. See [flexibility_trial_results.md](flexibility_trial_results.md).
