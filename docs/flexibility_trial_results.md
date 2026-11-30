@@ -13,7 +13,7 @@ cec                  payload 8bbbab0f3cb1ad63
 sdcard_sd            payload e2403cde33fe4128
 ```
 
-All three passed by 15:39 UTC the same day. The hardware is unchanged: the RTL under `src/` is the frozen logic, and the gate-level runs use the netlist of floorplan run 11 (`src/runs/margin5/final/nl/tt_um_akln0401_nuntius.nl.v`), whose layout the `hw-freeze` tag will point to once CI passes on it. The tag and commit named in the rules (`159b284`) are those at the time the rules were fixed.
+All three passed by 15:39 UTC the same day. The hardware is unchanged: the RTL under `src/` is the frozen logic, and the gate-level runs use the netlist of floorplan run 11 (`src/runs/margin5/final/nl/tt_um_akln0401_nuntius.nl.v`), whose layout the `hw-freeze` tag now marks (its CI run is pending). The tag and commit named in the rules (`159b284`) are those at the time the rules were fixed.
 
 Four undrawn pool protocols (mdio, microwire, usb_power_delivery, ir_rc5) were implemented after the round was published at 2026-11-27 17:00 UTC; none of them was drawn, and the rules' exclusion of demonstrated protocols applied when the pool was fixed.
 

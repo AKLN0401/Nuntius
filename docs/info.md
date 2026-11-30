@@ -1,15 +1,76 @@
 ## How it works
 
-Nuntius is a reprogrammable protocol emulator by Khoi Nguyen, an entry in the Jane Street open-source protocol-emulator ASIC competition. The chip implements pin-level protocols in firmware, loaded by a host over a serial peripheral interface (SPI) port after power-up. The chip loses its program when deselected, so the host reloads it each time. Design target: 60 MHz, 8x4 tiles, IHP CMOS5L.
+Nuntius is a reprogrammable protocol emulator by Khoi Nguyen, an entry in the Jane Street open-source protocol-emulator ASIC competition. A protocol is a set of rules for what the voltage on a wire does over time. UART, I2C, and USB are examples. Most chips build each protocol into fixed hardware. Nuntius builds in none. It implements pin-level protocols as programs (firmware), which a host computer loads over a serial peripheral interface (SPI) port after power-up. The chip loses its program when deselected, so the host reloads it each time. Design target: 60 MHz, 8x4 tiles, IHP CMOS5L.
 
-Architecture:
+### The architecture in plain terms
+
+The chip has two small processors, called engines. Each engine runs a program that switches pins on and off. Every instruction takes a known number of clock ticks, so the time of each edge on a pin is known exactly. This property is called cycle-exact. Cycle-exact timing is what lets a program make a UART, an SPI link, or a USB signal with the right bit lengths.
+
+Around each engine sit these parts:
+
+- **Instruction memory.** A 256-word static random-access memory (SRAM) that holds the engine's program.
+- **Lane.** Helper hardware for fast protocols. It holds a shift register, a checksum unit, a bit timer, and an encoding table (all explained below).
+- **FIFOs.** First-in, first-out queues that pass data words between the host and the engine.
+- **Crossbar.** A switch, shared by both engines, that connects any engine signal to any pin.
+
+The host writes programs, settings, and data over SPI, and the engines do the rest.
+
+### How a program controls a pin with exact timing
+
+Each engine has a clock divider (DIV). The engine advances only on a divider tick, which happens once every DIV clock cycles. One instruction takes one tick, plus 0 to 31 extra delay ticks that the program asks for with `delay=n`. A pin therefore changes at a time the programmer can count.
+
+The example `sw/examples/uart_tx.asm` sends bytes with a universal asynchronous receiver-transmitter (UART) at 8 data bits, no parity, 1 stop bit (8N1). A UART line idles high. A byte is sent as one low start bit, 8 data bits (least significant first), and one high stop bit. Each bit lasts the same time. The program uses 4 engine ticks per bit.
+
+```
+  SET pins, 1              ; line idles high
+next: PULL                 ; take one byte from the transmit FIFO into OSR
+  SET x, 7                 ; X counts 8 data bits (7 down to 0)
+  SET pins, 0 delay=3      ; start bit: line low for 1 + 3 = 4 ticks
+bit: OUT pins, 1 delay=2   ; send one data bit: 1 + 2 = 3 ticks
+  JMP x--, bit             ; 1 tick; loop while X was not 0, then subtract 1
+  SET pins, 1 delay=2      ; stop bit: line high
+  JMP always, next         ; go back for the next byte
+```
+
+- `SET pins, 1` drives logical pin 0 high. This is the idle level.
+- `PULL` loads a byte from the engine's transmit FIFO into the output shift register (OSR). If the FIFO is empty, the engine waits.
+- `SET x, 7` loads scratch register X with 7.
+- `SET pins, 0 delay=3` drives the pin low for the start bit. The instruction takes 1 tick plus 3 delay ticks, so the start bit lasts 4 ticks.
+- `OUT pins, 1 delay=2` shifts one bit out of the OSR onto the pin. It takes 1 + 2 = 3 ticks. The next instruction, `JMP x--, bit`, takes 1 tick. Each data bit therefore lasts 3 + 1 = 4 ticks.
+- `JMP x--, bit` jumps back to `bit` while X is not zero, then decrements X. The loop runs 8 times, once per data bit.
+- `SET pins, 1 delay=2` and `JMP always, next` return the line high for the stop bit, which also lasts at least 4 ticks, and then start the next byte.
+
+Every bit lasts 4 ticks, so the bit time is 4 x DIV clock cycles. At 60 MHz with DIV = 130, one tick lasts 130 / 60 MHz = 2.167 microseconds. One bit lasts 4 x 130 = 520 clock cycles = 8.667 microseconds, which gives 60,000,000 / 520 = 115,385 baud. This is 0.16 % away from the standard 115,200 baud, well inside what a UART receiver accepts. The Python model reproduces this timing exactly, because the model and the hardware count ticks the same way.
+
+### Engine details
 
 - Two cycle-exact engines. Each has its own 256-word instruction memory (one `RM_IHPSG13_1P_256x32_c2_bm_bist` SRAM macro) and runs an 11-opcode instruction set (JMP, WAIT, IN, OUT, PUSH, PULL, MOV, SET, ADD, LANE, IRQ). One instruction takes one divider tick plus 0–31 delay ticks, so pin timing is exact and repeatable. An engine has two scratch registers (X, Y), input and output shift registers (ISR, OSR) with autopush and autopull, a timeout register, and a timestamp.
-- One lane per engine. A lane holds a 32-bit lane shift register (LSR), a bit timer with clock recovery, a programmable cyclic redundancy check (CRC) unit (1–32 bits, any polynomial), and a line-code transducer (LCT). The LCT is a table-driven Mealy machine with 8 states, indexed by state and three select inputs. Each entry gives the next state, an output symbol, whether to consume a data bit, a counter operation, and an event flag. Bit stuffing, non-return-to-zero inverted (NRZI), Manchester, biphase mark and CAN stuffing are table contents, not hardware.
+- One lane per engine. A lane holds a 32-bit lane shift register (LSR), a bit timer with clock recovery, a programmable cyclic redundancy check (CRC) unit (1–32 bits, any polynomial), and a line-code transducer (LCT). A CRC is the checksum that many protocols append to a packet. The LCT is explained in the next section.
 - Receive timing: the bit timer resynchronizes to edges (hard or bounded by a synchronization jump width), so a receiver tracks a sender whose clock differs from its own.
-- A static crossbar maps each engine's 8 logical pins to the 7 protocol outputs and 8 bidirectional pads, and 5 protocol inputs plus the 8 bidirectional pads to the engines' inputs. A bidirectional pad with output value 0 and the output enable as data gives open-drain signalling (I2C).
+- A static crossbar maps each engine's 8 logical pins to the 7 protocol outputs and 8 bidirectional pads, and 5 protocol inputs plus the 8 bidirectional pads to the engines' inputs. A bidirectional pad with output value 0 and the output enable as data gives open-drain signalling (I2C). In open-drain signalling, a device only pulls the wire low or lets go of it, and a pull-up resistor makes the wire high.
 - Four word FIFOs (a transmit and a receive FIFO per engine, 4 words each) connect the engines to the host. A lane attached to a FIFO moves whole 32-bit words to and from it without engine instructions.
 - Two engines can cooperate through interrupt flags and by pushing words into each other's FIFOs. This is how a lane-based receiver hands bytes to a lane-based transmitter (UART bridge).
+
+### The line-code transducer (LCT)
+
+Many protocols do not send the data bits as they are. They change the bits first, so that the receiver can keep its clock aligned with the sender. This change is called a line code. A line code needs memory of what came before, so it is a small state machine: the output depends on the current state and the current input, and the state is updated each step.
+
+The LCT is that state machine, stored as a table. It is a Mealy machine (output depends on state and input) with 8 states. The table is indexed by the current state and three select inputs. Each table entry gives five things: the next state, an output symbol, whether to consume a data bit, a counter operation, and an event flag. The host writes the table into the lane over SPI. Bit stuffing, non-return-to-zero inverted (NRZI), Manchester, biphase mark, and CAN stuffing are table contents, not hardware. A new line code is a new table, not new hardware.
+
+Example: low-speed USB uses NRZI with bit stuffing.
+
+- NRZI: a data 0 flips the line level, and a data 1 keeps it.
+- Bit stuffing: after six 1s in a row, the sender inserts an extra 0, which forces a flip. The receiver then sees a level change at least every 7 symbols and can stay synchronized. The receiver removes the stuffed 0.
+
+The table's state is just the current line level. The lane's counter counts the 1s in a row, and one of the table's select inputs says whether the counter has reached 6. The transmitter table in words (`usb_nrzi` in `sw/lct.py`):
+
+| State | Condition | Output | Next state | Counter | Consume data bit |
+|---|---|---|---|---|---|
+| level L | counter reached 6 | flip (the stuffed 0) | opposite level | clear | no, the data bit waits for the next step |
+| level L | data bit 1 | stay at L | level L | add 1 | yes |
+| level L | data bit 0 | flip | opposite level | clear | yes |
+
+Sending the bits 1 1 1 1 1 1 1 produces six symbols at the same level, then a flipped symbol (the stuffed 0), then the seventh data bit is sent after it. Because the table is plain data, a script (`sw/lct.py`) can try every combination of transmitter and receiver state and prove that the receiver always recovers exactly what was sent.
 
 The complete contract is `spec.md` in the repository (draft 3, requirements R1–R28). The instruction encoding is `sw/isa.py`; the instruction-set simulator (ISS) in `sw/iss.py` is cycle-exact against it.
 

@@ -113,7 +113,7 @@ The two memory blocks (SRAMs) sit in the bottom corners. My cat is in the middle
 
 Closer in. Left: placed flip-flops and gates with everything above Metal1 hidden; the bands between the rows are power rails. Right: one NAND2 gate, with two PMOS transistors in the n-well at the top and two NMOS below. The red strips are the polysilicon gates. The standard cells and SRAM are from the IHP CMOS5L open PDK (IHP PDK Authors, Apache License 2.0).
 
-<img src="docs/img/layout_cells.png" alt="Placed standard cells, layers above Metal1 hidden" width="520"> <img src="docs/img/layout_nand2.png" alt="One NAND2 gate" width="240">
+<img src="docs/img/layout_cells.png" alt="Placed standard cells, layers above Metal1 hidden" width="520"> <img src="docs/img/layout_nand2.png" alt="One NAND2 gate" width="244">
 
 ## Where things are
 
