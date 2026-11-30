@@ -1,4 +1,4 @@
-# sigrok-cli -I vcd:downsample=20 -i /Users/khoinguyen/UMSILICON/JANESTREET-floorplan/test/../signoff/sigrok/out/trial_sdcard_sd_RTL.pins.vcd -P sdcard_sd:cmd=cmd:clk=clk
+# sigrok-cli -I vcd:downsample=20 -i trial_sdcard_sd_RTL.pins.vcd -P sdcard_sd:cmd=cmd:clk=clk
 sdcard_sd-1: 0
 sdcard_sd-1: 1
 sdcard_sd-1: 0

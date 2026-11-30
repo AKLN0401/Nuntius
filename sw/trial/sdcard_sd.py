@@ -436,7 +436,8 @@ def sigrok_decode(vcd, out_txt):
   args = ["sigrok-cli", "-I", "vcd:downsample=20", "-i", vcd, "-P", "sdcard_sd:cmd=cmd:clk=clk"]
   p = subprocess.run(args, capture_output=True, text=True)
   with open(out_txt, "w") as f:
-    f.write("# " + " ".join(args) + "\n" + p.stdout + p.stderr)
+    shown = [os.path.basename(a) if a == vcd else a for a in args]  # no machine-specific paths in the saved file
+    f.write("# " + " ".join(shown) + "\n" + p.stdout + p.stderr)
   assert p.returncode == 0 and not p.stderr.strip(), p.stderr
   assert not re.search(r"warn", p.stdout, re.I), "decoder warning"
   lines = [l.split(": ", 1)[1] for l in p.stdout.splitlines() if ": " in l]
