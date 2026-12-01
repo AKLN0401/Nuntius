@@ -330,8 +330,11 @@ def extend(reader, layer, sram_layer, clearance_um, stack_pitch, pin_face_margin
                 for p in pgroups.pop(k, []):
                     odb.dbBox_destroy(p)
                     pins_dropped += 1
-                odb.dbBox_create(bpin, m, keep.xMin(), keep.yMin(), keep.xMax(), keep.yMax())
-                pins_dropped -= 1
+                # The Tiny Tapeout pin check also rejects a power port narrower than 2.1 um, such as pdngen's
+                # 0.52 um channel repair stripe between the die edge and a macro: keep the wire, export no pin.
+                if keep.xMax() - keep.xMin() >= int(2.1 * dbu):
+                    odb.dbBox_create(bpin, m, keep.xMin(), keep.yMin(), keep.xMax(), keep.yMax())
+                    pins_dropped -= 1
         for k, ps in pgroups.items():           # pin boxes with no stripe under them
             for p in ps:
                 odb.dbBox_destroy(p)

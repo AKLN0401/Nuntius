@@ -17,8 +17,6 @@ GROW = 250
 MARGIN = 2000
 METAL2 = (10, 0)
 METAL3 = (30, 0)
-ACTIV_FILLER = (1, 22)
-METAL1_FILLER = (8, 22)
 PR_BOUNDARY = (189, 4)  # LibreLane reads the macro outline from this layer at Magic stream-out
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "src", "art")
@@ -64,14 +62,6 @@ def pixels(bits, pitch):
   return region
 
 
-def fill(w, h, size_x, size_y, space):
-  region = pya.Region()
-  for x in range(MARGIN, w - MARGIN - size_x + 1, size_x + space):
-    for y in range(MARGIN, h - MARGIN - size_y + 1, size_y + space):
-      region.insert(pya.Box(x, y, x + size_x, y + size_y))
-  return region
-
-
 def write_macro(name, shapes, obs, w, h):
   layout = pya.Layout()
   layout.dbu = 0.001
@@ -111,9 +101,8 @@ write_macro("nuntius_art", [(pixels(bits, TEXT_PITCH), METAL3)], [("Metal3", pya
 
 # The picture and the name share one block: a separate name block between the picture and the text cost 0.87 ns
 # of slow-corner setup slack. The name is on Metal3, so Metal3 routes still cross the picture.
-# The block holds no standard cells, so it carries Activ:filler and Metal1:filler to keep the chip's global Activ
-# and Metal1 densities above their 35 % minimums (AFil.g, M1.j). Signals route on Metal2 and above, so the Metal1
-# obstruction costs no routing.
+# The Metal1 obstruction keeps standard cells out of the block. No fill is drawn: the Tiny Tapeout precheck rejects
+# filler layers (datatype 22).
 NAME_GAP = 6000
 cat_bits = open(os.path.join(HERE, "cat_bits.txt")).read().split()
 cat_w = 2 * MARGIN + len(cat_bits[0]) * CAT_PITCH
@@ -124,8 +113,7 @@ name_x = (cat_w - name_w) // 2
 cat_y = name_h + NAME_GAP
 w, h = cat_w, cat_y + cat_h
 write_macro("nuntius_cat",
-            [(pixels(cat_bits, CAT_PITCH).moved(0, cat_y), METAL2), (pixels(name, TEXT_PITCH).moved(name_x, 0), METAL3),
-             (fill(w, h, 3000, 3000, 1500), ACTIV_FILLER), (fill(w, h, 5000, 2000, 1200), METAL1_FILLER)],
+            [(pixels(cat_bits, CAT_PITCH).moved(0, cat_y), METAL2), (pixels(name, TEXT_PITCH).moved(name_x, 0), METAL3)],
             [("Metal1", pya.Box(0, 0, w, h)), ("Metal2", pya.Box(0, cat_y, w, h)),
              ("Metal3", pya.Box(name_x, 0, name_x + name_w, name_h))],
             w, h)
